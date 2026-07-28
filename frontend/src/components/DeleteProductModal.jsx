@@ -12,7 +12,7 @@ const DeleteProductModal = ({ setOpenDelModal }) => {
 
     const deleteProduct = async () => {
         try {
-            const res = await axios.delete(`http://localhost:8000/product/delete/${id}`, {
+            const res = await axios.delete(`https://ekart-fs.onrender.com/product/delete/${id}`, {
                 headers: {
                     Authorization: `Bearer ${accessToken}`
                 }

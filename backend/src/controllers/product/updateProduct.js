@@ -5,7 +5,7 @@ export const updateProduct = async (req, res) => {
     const { name, category, description, price } = req.body;
     let imageUrl = "";
     if (req.file) {
-      imageUrl = `http://localhost:8000/uploads/${req.file.filename}`;
+      imageUrl = `https://ekart-fs.onrender.com/uploads/${req.file.filename}`;
     }
     const sellerId = req.userId;
     console.log(name, category, description, price, sellerId, imageUrl);

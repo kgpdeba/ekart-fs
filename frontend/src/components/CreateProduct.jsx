@@ -31,7 +31,7 @@ const CreateProduct = () => {
 
 
         try {
-            const res = await axios.post("http://localhost:8000/product/create", formData, {
+            const res = await axios.post("https://ekart-fs.onrender.com/product/create", formData, {
                 headers: {
                     Authorization: `Bearer ${accessToken}`,
                     "Content-Type": "multipart/form-data"

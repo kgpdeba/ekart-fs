@@ -20,7 +20,7 @@ const Login = () => {
     const [toggle, setToggle] = useState(false);
     const onSubmit = async (data) => {
         try {
-            const res = await axios.post("http://localhost:8000/auth/login", data);
+            const res = await axios.post("https://ekart-fs.onrender.com/auth/login", data);
             if (res.data.success) {
                 console.log(res.data)
                 localStorage.setItem("accessToken", res.data.accessToken);

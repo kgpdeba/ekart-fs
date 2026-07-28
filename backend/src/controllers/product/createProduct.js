@@ -30,7 +30,7 @@ export const createProduct = async (req, res) => {
       });
     }
 
-    const imageUrl = `http://localhost:8000/uploads/${req.file.filename}`;
+    const imageUrl = `https://ekart-fs.onrender.com/uploads/${req.file.filename}`;
 
     const data = await productSchema.create({
       name,

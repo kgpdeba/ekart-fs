@@ -23,7 +23,7 @@ const Register = () => {
     const onError = (errors, e) => console.log(errors, e);
     const onSubmit = async (data) => {
         try {
-            const res = await axios.post(`http://localhost:8000/auth/register/${role}`, data);
+            const res = await axios.post(`https://ekart-fs.onrender.com/auth/register/${role}`, data);
             console.log(res)
             if (res.data.success) {
                 console.log(res.data)

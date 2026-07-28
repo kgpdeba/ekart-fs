@@ -15,7 +15,7 @@ function Header() {
     const handleLogout = async () => {
         try {
 
-            const res = await axios.delete('http://localhost:8000/auth/logout', {
+            const res = await axios.delete('https://ekart-fs.onrender.com/auth/logout', {
                 headers: {
                     Authorization: `Bearer ${accessToken}`
                 }

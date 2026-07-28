@@ -11,7 +11,7 @@ function Verify() {
 
     const VerifyMail = async () => {
         try {
-            const res = await axios.get('http://localhost:8000/auth/verify', {
+            const res = await axios.get('https://ekart-fs.onrender.com/auth/verify', {
                 headers: {
                     Authorization: `Bearer ${verifyToken}`,
                 }

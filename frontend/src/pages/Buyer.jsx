@@ -75,9 +75,9 @@ const Buyer = () => {
             return
         }
 
-        const { data: { key } } = await axios.get("http://localhost:8000/api/payment/getKey")
+        const { data: { key } } = await axios.get("https://ekart-fs.onrender.com/api/payment/getKey")
         console.log(key)
-        const { data: { data } } = await axios.post(`http://localhost:8000/payment/paymentCheckout/${id}`, { amount }, {
+        const { data: { data } } = await axios.post(`https://ekart-fs.onrender.com/payment/paymentCheckout/${id}`, { amount }, {
             headers: {
                 Authorization: `Bearer ${accessToken}`
             }
@@ -91,7 +91,7 @@ const Buyer = () => {
             description: "Test Transaction",
             image: "https://example.com/your_logo",
             order_id: data.id,
-            callback_url: "http://localhost:8000/payment/paymentVerification",
+            callback_url: "https://ekart-fs.onrender.com/payment/paymentVerification",
             notes: { "address": "Razorpay Corporate Office" },
             theme: { "color": "orange" }
         };
@@ -107,7 +107,7 @@ const Buyer = () => {
                 console.log("oooo", order_id);
                 console.log("pay", payment_id);
                 await axios.post(
-                    `http://localhost:8000/payment/paymentFailed/${order_id}/${payment_id}`, {}
+                    `https://ekart-fs.onrender.com/payment/paymentFailed/${order_id}/${payment_id}`, {}
                 );
             } catch (error) {
                 console.log("my error", error);

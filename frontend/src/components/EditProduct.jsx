@@ -20,7 +20,7 @@ const EditProduct = () => {
   const getProduct = async () => {
     try {
 
-      const res = await axios.get(`http://localhost:8000/product/getById/${id}`, {
+      const res = await axios.get(`https://ekart-fs.onrender.com/product/getById/${id}`, {
         headers: {
           Authorization: `Bearer ${accessToken}`
         }
@@ -57,7 +57,7 @@ const EditProduct = () => {
     console.log("new data", formData);
 
     try {
-      const res = await axios.put(`http://localhost:8000/product/update/${id}`, formData, {
+      const res = await axios.put(`https://ekart-fs.onrender.com/product/update/${id}`, formData, {
         headers: {
           Authorization: `Bearer ${accessToken}`,
           "Content-Type": "multipart/form-data"

@@ -8,7 +8,7 @@ export const getAllProducts = createAsyncThunk(
     try {
       const accessToken = localStorage.getItem("accessToken");
       const res = await axios.get(
-        "http://localhost:8000/product/searchSortPaginate",
+        "https://ekart-fs.onrender.com/product/searchSortPaginate",
         {
           headers: {
             Authorization: `Bearer ${accessToken}`,
@@ -32,7 +32,7 @@ export const getAll = createAsyncThunk(
   async (_, { rejectWithvalue }) => {
     try {
       const accessToken = localStorage.getItem("accessToken");
-      const res = await axios.get("http://localhost:8000/product/getAll", {
+      const res = await axios.get("https://ekart-fs.onrender.com/product/getAll", {
         headers: {
           Authorization: `Bearer ${accessToken}`,
         },
